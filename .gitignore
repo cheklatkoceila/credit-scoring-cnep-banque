@@ -1,0 +1,27 @@
+# --- Données bancaires : ne JAMAIS versionner (confidentielles) ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.xlsx
+*.xls
+*.csv
+
+# --- Modèles entraînés / artefacts ---
+*.pkl
+*.joblib
+*.model
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- OS / éditeurs ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
